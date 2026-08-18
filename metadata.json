@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Text to Speech",
+  "description": "Aplikasi Text-to-Speech modern berbasis AI Gemini TTS dan Web Speech dengan kontrol suara natural, intonasi emosi, percakapan multi-speaker, visualizer audio, dan ekspor WAV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

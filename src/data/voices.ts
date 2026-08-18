@@ -1,0 +1,103 @@
+import { VoiceOption, ToneStyle } from '../types';
+
+export const GEMINI_VOICES: VoiceOption[] = [
+  {
+    id: 'Kore',
+    name: 'Kore',
+    gender: 'female',
+    tone: 'Hangat, Lembut & Jelas',
+    description: 'Suara wanita yang ramah, artikulatif, dan sangat natural untuk narasi dan percakapan.',
+    sampleText: 'Halo! Saya Kore, siap membacakan naskah Anda dengan intonasi yang hangat dan ramah.',
+    tag: 'Populer',
+  },
+  {
+    id: 'Puck',
+    name: 'Puck',
+    gender: 'male',
+    tone: 'Energik, Dinamis & Percaya Diri',
+    description: 'Suara pria muda yang bersemangat, sangat cocok untuk konten promo, podcast, dan panduan interaktif.',
+    sampleText: 'Hai semuanya! Bersama saya Puck, mari buat konten suara Anda terdengar lebih hidup!',
+    tag: 'Favorit',
+  },
+  {
+    id: 'Charon',
+    name: 'Charon',
+    gender: 'male',
+    tone: 'Berat, Dalam & Berwibawa',
+    description: 'Suara pria matang dengan resonansi dalam, ideal untuk dokumenter, berita, dan audiobook formal.',
+    sampleText: 'Selamat datang. Saya Charon, membawakan berita dan narasi dengan ketegasan serta kejelasan maksimal.',
+    tag: 'Formal',
+  },
+  {
+    id: 'Fenrir',
+    name: 'Fenrir',
+    gender: 'male',
+    tone: 'Tegas, Kuat & Maskulin',
+    description: 'Vokal pria tegas dengan artikulasi mantap untuk instruksi, modul edukasi, dan video korporat.',
+    sampleText: 'Langkah pertama untuk memulai adalah mempersiapkan teks Anda dengan teliti.',
+    tag: 'Artikulatif',
+  },
+  {
+    id: 'Zephyr',
+    name: 'Zephyr',
+    gender: 'female',
+    tone: 'Tenang, Menyejukkan & Halus',
+    description: 'Suara wanita lembut menenangkan, sangat cocok untuk meditasi, cerita pengantar tidur, dan puisi.',
+    sampleText: 'Tarik napas perlahan, rasakan ketenangan mengalir di setiap hembusan napas Anda.',
+    tag: 'Relaksasi',
+  },
+  {
+    id: 'Aoede',
+    name: 'Aoede',
+    gender: 'female',
+    tone: 'Elegan, Cerdas & Ceria',
+    description: 'Suara wanita ekspresif dengan intonasi lincah dan berkarakter untuk storytelling dan video kreatif.',
+    sampleText: 'Di sebuah negeri yang jauh di balik cakrawala, petualangan baru saja dimulai!',
+    tag: 'Ekspresif',
+  },
+];
+
+export const TONE_STYLES: ToneStyle[] = [
+  {
+    id: 'neutral',
+    name: 'Alami & Netral',
+    prompt: 'Speak in a natural, balanced, and conversational tone.',
+    iconName: 'Smile',
+    description: 'Intonasi seimbang sehari-hari tanpa berlebihan',
+  },
+  {
+    id: 'cheerful',
+    name: 'Ceria & Bersemangat',
+    prompt: 'Speak with enthusiastic, joyful, and bright energy.',
+    iconName: 'Sparkles',
+    description: 'Cocok untuk iklan, promosi, dan sapaan pagi',
+  },
+  {
+    id: 'calm',
+    name: 'Tenang & Menyejukkan',
+    prompt: 'Speak gently, soothingly, and at a calm, mindful pace.',
+    iconName: 'Moon',
+    description: 'Cocok untuk meditasi, relaksasi, dan bedtime story',
+  },
+  {
+    id: 'news',
+    name: 'Pembaca Berita Resmi',
+    prompt: 'Speak like a professional news anchor: authoritative, crisp, and articulate.',
+    iconName: 'Radio',
+    description: 'Formal, lugas, dan terstruktur untuk pengumuman penting',
+  },
+  {
+    id: 'storytelling',
+    name: 'Mendongeng & Dramatis',
+    prompt: 'Speak with dramatic pacing, rich expressions, and captivating storytelling rhythm.',
+    iconName: 'BookOpen',
+    description: 'Sangat hidup untuk cerita dongeng dan novel audio',
+  },
+  {
+    id: 'whisper',
+    name: 'Bisik & Lembut',
+    prompt: 'Speak in an intimate, soft, near-whisper ASMR style tone.',
+    iconName: 'Mic',
+    description: 'Sentuhan intim dan bisikan lembut santai',
+  },
+];
